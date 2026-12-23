@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Download StudyApp Local for Windows.">
+  <link rel="canonical" href="https://studyapp.markellosecosystem.com/">
+  <link rel="alternate" hreflang="en" href="https://studyapp.markellosecosystem.com/">
+  <link rel="alternate" hreflang="el" href="https://studyapp.markellosecosystem.com/el/">
+  <link rel="alternate" hreflang="x-default" href="https://studyapp.markellosecosystem.com/">
+  <title>StudyApp Local · Download for Windows</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --canvas: #f7f8fa;
+      --ink: #172235;
+      --muted: #46556b;
+      --line: #cbd4df;
+      --accent: #2054b6;
+      --accent-hover: #19428f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --canvas: #101724; --ink: #eef3fa; --muted: #b7c5d9; --line: #42526b; --accent: #245bbb; --accent-hover: #3168c7; }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-inline-size: 41rem; margin-inline: auto; padding: clamp(2.5rem, 11vh, 6rem) clamp(1rem, 5vw, 2rem); }
+    h1 { margin: .45rem 0 .75rem; font-size: clamp(2.15rem, 8vw, 3.8rem); line-height: 1.06; letter-spacing: -.04em; }
+    h2 { font-size: 1.18rem; margin: 0 0 .6rem; }
+    p { margin: 0 0 .8rem; }
+    .eyebrow { color: var(--muted); font-size: .85rem; font-weight: 650; letter-spacing: .06em; }
+    .lede { max-inline-size: 48ch; font-size: 1.12rem; }
+    .secondary { color: var(--muted); }
+    .download { display: inline-flex; min-block-size: 3rem; max-inline-size: 100%; align-items: center; padding: .65rem 1rem; margin: .7rem 0 .4rem; border-radius: .55rem; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+    .download:hover { background: var(--accent-hover); }
+    .languages { display: flex; flex-wrap: wrap; gap: .35rem .7rem; margin-block-end: 1.15rem; }
+    .languages > :is(a, span) { min-block-size: 2.75rem; display: inline-flex; align-items: center; padding-inline: .5rem; }
+    .languages [aria-current] { color: var(--muted); font-weight: 650; }
+    a { color: inherit; text-underline-offset: .15em; }
+    :is(a, summary):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: .16rem; }
+    .download:focus-visible { outline-color: var(--ink); }
+    .migration { border: 1px solid var(--line); border-inline-start: .25rem solid var(--accent); border-radius: .45rem; margin-block: 1rem; padding: 1rem; }
+    .migration p { margin: 0; }
+    section { border-block-start: 1px solid var(--line); margin-block-start: 1.75rem; padding-block-start: 1.4rem; }
+    ol, ul { padding-inline-start: 1.45rem; margin-block: .4rem .8rem; }
+    li { margin-block: .3rem; }
+    code { overflow-wrap: anywhere; }
+    summary { cursor: pointer; font-weight: 650; }
+    details[open] summary { margin-block-end: .5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="languages" aria-label="Language"><span lang="en" aria-current="page">English</span><a lang="el" hreflang="el" href="/el/">Ελληνικά</a></nav>
+    <p class="eyebrow">MARKELLOS ECOSYSTEM</p>
+    <h1>StudyApp Local</h1>
+    <p class="lede">Your study workspace for Windows. Use flashcards, notes and AI tools in the app on your computer.</p>
+    <a class="download" href="https://github.com/mmark76/StudyApp-Releases/releases/download/v1.7.9/StudyApp-Local-Windows-Setup-v1.7.9.exe">Download for Windows</a>
+    <p class="secondary">Version 1.7.9 · Windows Setup</p>
+    <p><a href="https://github.com/mmark76/StudyApp-Releases/releases/download/v1.7.9/StudyApp-Local-Windows-Stable-v1.7.9.zip">Portable ZIP (manual installation)</a></p>
+
+    <aside class="migration" aria-labelledby="migration">
+      <h2 id="migration">Already using StudyApp? One-time update required</h2>
+      <p>If you installed version 1.7.8 or earlier, download and run the Windows installer above once to switch to the new public update service. Save your work and keep your existing data. If Documents/StudyApp/App already exists and setup does not recognize it, use the portable ZIP in a separate folder. Do not overwrite or delete the existing folder. Future updates are available in Settings → Update.</p>
+    </aside>
+
+    <section aria-labelledby="start">
+      <h2 id="start">First launch</h2>
+      <ol>
+        <li>Make sure Python 3 is installed.</li>
+        <li>Download the Windows installer and run it. Confirm the setup prompt.</li>
+        <li>Launch StudyApp after setup. For the portable ZIP, extract it and run <code>Start StudyApp Local.bat</code>.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="guides">
+      <h2 id="guides">Guides</h2>
+      <ul>
+        <li><a href="https://github.com/mmark76/StudyApp-Releases/blob/main/README.md">Release repository · README</a></li>
+        <li><a href="https://github.com/mmark76/StudyApp-Releases/releases/tag/v1.7.9">Release notes and SHA-256 checksums</a></li>
+      </ul>
+      <details>
+        <summary>Updating to a newer version</summary>
+        <p>From an installation that uses this public release feed, open Settings and select Update. For older installations still pointing to the private repository, manually install the new package once. Keep your existing data and do not overwrite or delete personal files.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

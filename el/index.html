@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Κατέβασε το StudyApp Local για Windows.">
+  <link rel="canonical" href="https://studyapp.markellosecosystem.com/el/">
+  <link rel="alternate" hreflang="en" href="https://studyapp.markellosecosystem.com/">
+  <link rel="alternate" hreflang="el" href="https://studyapp.markellosecosystem.com/el/">
+  <link rel="alternate" hreflang="x-default" href="https://studyapp.markellosecosystem.com/">
+  <title>StudyApp Local · Λήψη για Windows</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --canvas: #f7f8fa;
+      --ink: #172235;
+      --muted: #46556b;
+      --line: #cbd4df;
+      --accent: #2054b6;
+      --accent-hover: #19428f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --canvas: #101724; --ink: #eef3fa; --muted: #b7c5d9; --line: #42526b; --accent: #245bbb; --accent-hover: #3168c7; }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-inline-size: 41rem; margin-inline: auto; padding: clamp(2.5rem, 11vh, 6rem) clamp(1rem, 5vw, 2rem); }
+    h1 { margin: .45rem 0 .75rem; font-size: clamp(2.15rem, 8vw, 3.8rem); line-height: 1.06; letter-spacing: -.04em; }
+    h2 { font-size: 1.18rem; margin: 0 0 .6rem; }
+    p { margin: 0 0 .8rem; }
+    .eyebrow { color: var(--muted); font-size: .85rem; font-weight: 650; letter-spacing: .06em; }
+    .lede { max-inline-size: 48ch; font-size: 1.12rem; }
+    .secondary { color: var(--muted); }
+    .download { display: inline-flex; min-block-size: 3rem; max-inline-size: 100%; align-items: center; padding: .65rem 1rem; margin: .7rem 0 .4rem; border-radius: .55rem; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+    .download:hover { background: var(--accent-hover); }
+    .languages { display: flex; flex-wrap: wrap; gap: .35rem .7rem; margin-block-end: 1.15rem; }
+    .languages > :is(a, span) { min-block-size: 2.75rem; display: inline-flex; align-items: center; padding-inline: .5rem; }
+    .languages [aria-current] { color: var(--muted); font-weight: 650; }
+    a { color: inherit; text-underline-offset: .15em; }
+    :is(a, summary):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: .16rem; }
+    .download:focus-visible { outline-color: var(--ink); }
+    .migration { border: 1px solid var(--line); border-inline-start: .25rem solid var(--accent); border-radius: .45rem; margin-block: 1rem; padding: 1rem; }
+    .migration p { margin: 0; }
+    section { border-block-start: 1px solid var(--line); margin-block-start: 1.75rem; padding-block-start: 1.4rem; }
+    ol, ul { padding-inline-start: 1.45rem; margin-block: .4rem .8rem; }
+    li { margin-block: .3rem; }
+    code { overflow-wrap: anywhere; }
+    summary { cursor: pointer; font-weight: 650; }
+    details[open] summary { margin-block-end: .5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="languages" aria-label="Γλώσσα"><a lang="en" hreflang="en" href="/">English</a><span lang="el" aria-current="page">Ελληνικά</span></nav>
+    <p class="eyebrow">MARKELLOS ECOSYSTEM</p>
+    <h1>StudyApp Local</h1>
+    <p class="lede">Ο χώρος μελέτης σου για Windows. Κάρτες, σημειώσεις και εργαλεία AI στην εφαρμογή του υπολογιστή σου.</p>
+    <a class="download" href="https://github.com/mmark76/StudyApp-Releases/releases/download/v1.7.9/StudyApp-Local-Windows-Setup-v1.7.9.exe">Λήψη για Windows</a>
+    <p class="secondary">Έκδοση 1.7.9 · Windows Setup</p>
+    <p><a href="https://github.com/mmark76/StudyApp-Releases/releases/download/v1.7.9/StudyApp-Local-Windows-Stable-v1.7.9.zip">Portable ZIP (χειροκίνητη εγκατάσταση)</a></p>
+
+    <aside class="migration" aria-labelledby="migration">
+      <h2 id="migration">Χρησιμοποιείς ήδη το StudyApp; Απαιτείται μία ενημέρωση</h2>
+      <p>Αν έχεις την έκδοση 1.7.8 ή παλιότερη, κατέβασε και εκτέλεσε τον εγκαταστάτη Windows πιο πάνω μία φορά για μετάβαση στη νέα δημόσια υπηρεσία ενημερώσεων. Αποθήκευσε την εργασία σου και διατήρησε τα δεδομένα σου. Αν υπάρχει ήδη ο φάκελος Documents/StudyApp/App και ο εγκαταστάτης δεν τον αναγνωρίζει, χρησιμοποίησε το portable ZIP σε ξεχωριστό φάκελο. Μην αντικαταστήσεις ή διαγράψεις τον υπάρχοντα φάκελο. Οι επόμενες ενημερώσεις θα γίνονται από τις Ρυθμίσεις → Update.</p>
+    </aside>
+
+    <section aria-labelledby="start">
+      <h2 id="start">Πρώτη εκκίνηση</h2>
+      <ol>
+        <li>Βεβαιώσου ότι έχεις εγκατεστημένη την Python 3.</li>
+        <li>Κατέβασε και εκτέλεσε τον εγκαταστάτη Windows. Επιβεβαίωσε την εγκατάσταση.</li>
+        <li>Άνοιξε το StudyApp μετά την εγκατάσταση. Για το portable ZIP, αποσυμπίεσε και εκτέλεσε το <code lang="en">Start StudyApp Local.bat</code>.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="guides">
+      <h2 id="guides">Οδηγοί</h2>
+      <ul>
+        <li><a href="https://github.com/mmark76/StudyApp-Releases/blob/main/README.md">Αποθετήριο εκδόσεων · README</a></li>
+        <li><a href="https://github.com/mmark76/StudyApp-Releases/releases/tag/v1.7.9">Σημειώσεις έκδοσης και SHA-256 checksums</a></li>
+      </ul>
+      <details>
+        <summary>Αναβάθμιση σε νεότερη έκδοση</summary>
+        <p>Από εγκατάσταση που χρησιμοποιεί το δημόσιο αποθετήριο εκδόσεων, άνοιξε τις Ρυθμίσεις και επίλεξε Update. Για παλιότερη εγκατάσταση που συνδέεται με το ιδιωτικό αποθετήριο, εγκατέστησε το νέο πακέτο μία φορά χειροκίνητα. Διατήρησε τα δεδομένα σου και μην αντικαταστήσεις ή διαγράψεις προσωπικά αρχεία.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
