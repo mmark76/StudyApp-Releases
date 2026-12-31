@@ -63,6 +63,9 @@
     .start-local:hover { border-color: var(--accent-hover); box-shadow: inset 0 0 0 1px var(--accent-hover); }
     .start-local-note { max-inline-size: 52ch; font-size: .85rem; margin-block-end: .8rem; }
     .download:hover { background: var(--accent-hover); }
+    .user-guide-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .6rem; }
+    .user-guide-link { display: inline-flex; min-block-size: 2.75rem; align-items: center; padding: .5rem .75rem; border: 1px solid var(--accent); border-radius: .4rem; font-weight: 650; line-height: 1.25; text-decoration: none; }
+    .user-guide-link:hover { border-color: var(--accent-hover); box-shadow: inset 0 0 0 1px var(--accent-hover); }
     .languages { display: flex; flex-wrap: wrap; gap: .35rem .7rem; margin-block-end: 1.15rem; }
     .languages > :is(a, span) { min-block-size: 2.75rem; display: inline-flex; align-items: center; padding-inline: .5rem; }
     .languages [aria-current] { color: var(--muted); font-weight: 650; }
@@ -77,7 +80,7 @@
     code { overflow-wrap: anywhere; }
     summary { cursor: pointer; font-weight: 650; }
     details[open] summary { margin-block-end: .5rem; }
-    #privacy-and-costs > summary { font-size: 1.15rem; color: var(--ink); }
+    #privacy-and-costs > summary, #personal-use > summary, #installation-and-removal > summary { font-size: 1.15rem; color: var(--ink); }
   </style>
 </head>
 <body>
@@ -89,7 +92,7 @@
     <h1>StudyApp Local</h1>
     <p class="lede">Your study workspace for your computer. Use flashcards, notes and AI tools in the app.</p>
     <p class="secondary">No charges are collected by StudyApp. Optional third-party AI and web-search services may charge you. <a href="#privacy-and-costs" data-open-privacy>Privacy, analytics and costs</a></p>
-    <p><a href="#personal-use">Personal-use terms</a> · <a href="#installation-and-removal">Installation and removal</a> · <a href="mailto:markellos.markides@gmail.com?subject=StudyApp%20Feedback">Email support</a></p>
+    <p><a href="#personal-use">Personal-use terms</a> · <a href="#installation-and-removal">Installation and removal</a> · <a href="mailto:markellos.markides@gmail.com?subject=StudyApp%20Feedback">Email support</a> · <a href="#studyapp-user-guides">User guide (PDF)</a></p>
     <p class="secondary" id="windows-signature-note">The current Windows Setup EXE is unsigned. SmartScreen may show a warning or block it. Verify the SHA-256 from the official release; this checks file integrity, not the publisher's identity. Do not bypass Windows protections. Contact support if blocked.</p>
     <!-- Platform icons: Font Awesome Free v6.7.2 by Fonticons, Inc. (CC BY 4.0), https://fontawesome.com/license/free; paths unmodified. -->
     <div class="primary-actions">
@@ -107,6 +110,10 @@
       <h2 id="migration">Already using StudyApp? One-time update required</h2>
       <p>If you installed version 1.7.8 or earlier, download and run the Windows installer above once to switch to the new public update service. Save your work and keep your existing data. If Documents/StudyApp/App already exists and setup does not recognize it, use the portable ZIP in a separate folder. Do not overwrite or delete the existing folder. Future updates are available in Settings → Update.</p>
     </aside>
+
+    <section aria-labelledby="studyapp-user-guides"><h2 id="studyapp-user-guides">StudyApp user guide (PDF)</h2><p class="secondary">Reference edition for Desktop 1.7.52, with Microsoft Store, Android BETA and Web coverage as described in the guide.</p><div class="user-guide-actions"><a class="user-guide-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/guides/StudyApp_User_Guide_EN_v1.7.52.pdf" hreflang="en">English · 64 pages</a><a class="user-guide-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/guides/StudyApp_User_Guide_EL_v1.7.52.pdf" hreflang="el">Ελληνικά · 64 pages</a><a class="user-guide-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/guides/StudyApp_User_Guide_EN-EL_v1.7.52.pdf">Bilingual · 127 pages</a></div></section>
+
+    <details id="studyapp-feedback"><summary>Feedback and testing (fillable PDFs)</summary><p class="secondary">Choose your edition, download the blank form, fill it in and save it. Responses are not uploaded automatically. Do not include names, account details, keys or personal study content.</p><ul><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/01-StudyApp-Windows-Setup-Feedback-EL-EN-Fillable-r3.pdf">Windows Setup (EXE) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/02-StudyApp-Windows-Portable-Feedback-EL-EN-Fillable-r3.pdf">Windows Portable (ZIP) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/03-StudyApp-Linux-Feedback-EL-EN-Fillable-r3.pdf">Linux (TAR.GZ) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/04-StudyApp-macOS-Apple-Silicon-Feedback-EL-EN-Fillable-r3.pdf">macOS Apple Silicon · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/05-StudyApp-macOS-Intel-Feedback-EL-EN-Fillable-r3.pdf">macOS Intel · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/06-StudyApp-Windows-Microsoft-Store-Feedback-EL-EN-Fillable-r3.pdf">Microsoft Store (MSIX) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/07-StudyApp-Android-Cloud-Tablet-Feedback-EL-EN-Fillable-r3.pdf">Android Cloud Tablet (BETA) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/08-StudyApp-Android-Practice-Phone-Feedback-EL-EN-Fillable-r3.pdf">Android Practice Phone (BETA) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/09-StudyApp-StudyApp-Web-Feedback-EL-EN-Fillable-r3.pdf">StudyApp Web · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/10-StudyApp-Landing-Download-Site-Feedback-EL-EN-Fillable-r3.pdf">Landing / Download page · PDF</a></li></ul></details>
 
     <section aria-labelledby="start">
       <h2 id="start">First launch</h2>
@@ -154,33 +161,38 @@
         <p>Manual downloads use Cloudflare Turnstile to detect automated traffic. Cloudflare processes technical browser signals for security; this is separate from site analytics. Release downloads are hosted by GitHub. See the <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile Privacy Addendum</a>.</p>
       </details>
     </section>
-    <section aria-labelledby="personal-use">
-      <h2 id="personal-use">Personal-use terms and licence</h2>
-      <p>Copyright © 2026 Markellos Markides. All rights reserved. Third-party components retain their own licences. See the full legal information inside StudyApp.</p>
-      <p>You may download, install and run an unmodified official public application package on your own devices for your ordinary personal study, including copies needed for installation and use. This does not transfer copyright or grant source access.</p>
-      <p>Other copying, modification, redistribution, republishing, sublicensing, sale or other exploitation requires prior written permission, except for rights that applicable law does not allow to be restricted.</p>
-      <p>The project is supplied as is, without warranty to the extent permitted by law.</p>
+    <section aria-labelledby="personal-use-heading">
+      <details id="personal-use">
+        <summary id="personal-use-heading">Personal-use terms and licence</summary>
+        <p>Copyright © 2026 Markellos Markides. All rights reserved. Third-party components retain their own licences. See the full legal information inside StudyApp.</p>
+        <p>You may download, install and run an unmodified official public application package on your own devices for your ordinary personal study, including copies needed for installation and use. This does not transfer copyright or grant source access.</p>
+        <p>Other copying, modification, redistribution, republishing, sublicensing, sale or other exploitation requires prior written permission, except for rights that applicable law does not allow to be restricted.</p>
+        <p>The project is supplied as is, without warranty to the extent permitted by law.</p>
+      </details>
     </section>
-    <section aria-labelledby="installation-and-removal">
-      <h2 id="installation-and-removal">Installation, safe removal and retained data</h2>
-      <p>Windows Setup does not overwrite an existing App folder or create an uninstaller. For current installations use Settings → Update. A separate portable folder does not migrate data to another browser or profile. Before removal export progress/settings JSON and copy files separately; JSON does not contain file blobs, Documents copies, chat archives or credentials.</p>
-      <p>To remove saved protected connections, use the relevant Disconnect or Remove saved key controls while the app runs. Disconnect attempts provider revocation where supported. Removing the app does not clear credentials, revoke accounts or cancel billable cloud resources.</p>
-      <p>Windows: remove an optional Start registration with its own Configure StudyApp Start.bat if you enabled it, and remove only the StudyApp shortcut if it remains. Save work and run Stop StudyApp Local Server.bat before removal. Closing the last registered browser document starts a 30-second grace period only if its close signal is delivered. Inactivity or missing heartbeat does not stop the server; use explicit Stop after a browser crash. Linux/macOS: use the packaged stop instructions.</p>
-      <p>Remove only the known App folder or extracted portable runtime folder. Do not delete the whole StudyApp parent or Documents folders. Retain the original files and separate Chat History, Study Material, study output and Data folders, including a custom archive location.</p>
-      <p>Browser site data and separate Documents files are different storage locations. Removing the app files does not clear either or remove protected connections. Choose and back up each class separately before deleting it. Browser data is origin/profile-specific; OS folder sync (such as OneDrive) may copy ordinary files online. On Android BETA, platform uninstall can remove local app data; save independent copies first.</p>
-      <p>Use Email support above or Feedback in the app. Do not send API keys, passwords or private study material; include the version and operating system instead.</p>
+    <section aria-labelledby="installation-and-removal-heading">
+      <details id="installation-and-removal">
+        <summary id="installation-and-removal-heading">Installation, safe removal and retained data</summary>
+        <p>Windows Setup does not overwrite an existing App folder or create an uninstaller. For current installations use Settings → Update. A separate portable folder does not migrate data to another browser or profile. Before removal export progress/settings JSON and copy files separately; JSON does not contain file blobs, Documents copies, chat archives or credentials.</p>
+        <p>To remove saved protected connections, use the relevant Disconnect or Remove saved key controls while the app runs. Disconnect attempts provider revocation where supported. Removing the app does not clear credentials, revoke accounts or cancel billable cloud resources.</p>
+        <p>Windows: remove an optional Start registration with its own Configure StudyApp Start.bat if you enabled it, and remove only the StudyApp shortcut if it remains. Save work and run Stop StudyApp Local Server.bat before removal. Closing the last registered browser document starts a 30-second grace period only if its close signal is delivered. Inactivity or missing heartbeat does not stop the server; use explicit Stop after a browser crash. Linux/macOS: use the packaged stop instructions.</p>
+        <p>Remove only the known App folder or extracted portable runtime folder. Do not delete the whole StudyApp parent or Documents folders. Retain the original files and separate Chat History, Study Material, study output and Data folders, including a custom archive location.</p>
+        <p>Browser site data and separate Documents files are different storage locations. Removing the app files does not clear either or remove protected connections. Choose and back up each class separately before deleting it. Browser data is origin/profile-specific; OS folder sync (such as OneDrive) may copy ordinary files online. On Android BETA, platform uninstall can remove local app data; save independent copies first.</p>
+        <p>Use Email support above or Feedback in the app. Do not send API keys, passwords or private study material; include the version and operating system instead.</p>
+      </details>
     </section>
     <footer>© 2026 Markellos Markides. All rights reserved. · <a href="#privacy-and-costs" data-open-privacy>Privacy, analytics, costs and licence</a></footer>
     <script>
       (function () {
-        const policy = document.getElementById("privacy-and-costs");
-        function openLinkedPolicy() {
-          if (window.location.hash === "#privacy-and-costs") policy.open = true;
+        const ids = ["privacy-and-costs", "personal-use", "installation-and-removal"];
+        function openLinkedPolicy(hash = window.location.hash) {
+          const id = ids.find(candidate => hash === "#" + candidate);
+          if (id) document.getElementById(id).open = true;
         }
         openLinkedPolicy();
-        window.addEventListener("hashchange", openLinkedPolicy);
-        document.querySelectorAll('a[data-open-privacy]').forEach(link => {
-          link.addEventListener("click", () => { policy.open = true; });
+        window.addEventListener("hashchange", () => openLinkedPolicy());
+        document.querySelectorAll('a').forEach(link => {
+          link.addEventListener("click", () => openLinkedPolicy(link.hash));
         });
       })();
     </script>

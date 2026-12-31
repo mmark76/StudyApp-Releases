@@ -63,6 +63,9 @@
     .start-local:hover { border-color: var(--accent-hover); box-shadow: inset 0 0 0 1px var(--accent-hover); }
     .start-local-note { max-inline-size: 52ch; font-size: .85rem; margin-block-end: .8rem; }
     .download:hover { background: var(--accent-hover); }
+    .user-guide-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .6rem; }
+    .user-guide-link { display: inline-flex; min-block-size: 2.75rem; align-items: center; padding: .5rem .75rem; border: 1px solid var(--accent); border-radius: .4rem; font-weight: 650; line-height: 1.25; text-decoration: none; }
+    .user-guide-link:hover { border-color: var(--accent-hover); box-shadow: inset 0 0 0 1px var(--accent-hover); }
     .languages { display: flex; flex-wrap: wrap; gap: .35rem .7rem; margin-block-end: 1.15rem; }
     .languages > :is(a, span) { min-block-size: 2.75rem; display: inline-flex; align-items: center; padding-inline: .5rem; }
     .languages [aria-current] { color: var(--muted); font-weight: 650; }
@@ -77,7 +80,7 @@
     code { overflow-wrap: anywhere; }
     summary { cursor: pointer; font-weight: 650; }
     details[open] summary { margin-block-end: .5rem; }
-    #privacy-and-costs > summary { font-size: 1.15rem; color: var(--ink); }
+    #privacy-and-costs > summary, #personal-use > summary, #installation-and-removal > summary { font-size: 1.15rem; color: var(--ink); }
   </style>
 </head>
 <body>
@@ -89,7 +92,7 @@
     <h1>StudyApp Local</h1>
     <p class="lede">Ο χώρος μελέτης στον υπολογιστή σου. Κάρτες, σημειώσεις και εργαλεία AI στην εφαρμογή.</p>
     <p class="secondary">Το StudyApp δεν εισπράττει χρεώσεις. Προαιρετικές υπηρεσίες AI και διαδικτυακής αναζήτησης τρίτων μπορεί να σε χρεώσουν. <a href="#privacy-and-costs" data-open-privacy>Απόρρητο, analytics και χρεώσεις</a></p>
-    <p><a href="#personal-use">Όροι προσωπικής χρήσης</a> · <a href="#installation-and-removal">Εγκατάσταση και αφαίρεση</a> · <a href="mailto:markellos.markides@gmail.com?subject=StudyApp%20Feedback">Email υποστήριξης</a></p>
+    <p><a href="#personal-use">Όροι προσωπικής χρήσης</a> · <a href="#installation-and-removal">Εγκατάσταση και αφαίρεση</a> · <a href="mailto:markellos.markides@gmail.com?subject=StudyApp%20Feedback">Email υποστήριξης</a> · <a href="#studyapp-user-guides">Οδηγός χρήσης (PDF)</a></p>
     <p class="secondary" id="windows-signature-note">Ο τρέχων εγκαταστάτης Windows Setup EXE είναι ανυπόγραφος. Το SmartScreen ενδέχεται να εμφανίσει προειδοποίηση ή να τον αποκλείσει. Έλεγξε το SHA-256 από την επίσημη έκδοση· επιβεβαιώνει την ακεραιότητα του αρχείου, όχι την ταυτότητα του εκδότη. Μην παρακάμπτεις τις προστασίες των Windows. Αν αποκλειστεί, επικοινώνησε με την υποστήριξη.</p>
     <!-- Platform icons: Font Awesome Free v6.7.2 by Fonticons, Inc. (CC BY 4.0), https://fontawesome.com/license/free; paths unmodified. -->
     <div class="primary-actions">
@@ -107,6 +110,10 @@
       <h2 id="migration">Χρησιμοποιείς ήδη το StudyApp; Απαιτείται μία ενημέρωση</h2>
       <p>Αν έχεις την έκδοση 1.7.8 ή παλιότερη, κατέβασε και εκτέλεσε τον εγκαταστάτη Windows πιο πάνω μία φορά για μετάβαση στη νέα δημόσια υπηρεσία ενημερώσεων. Αποθήκευσε την εργασία σου και διατήρησε τα δεδομένα σου. Αν υπάρχει ήδη ο φάκελος Documents/StudyApp/App και ο εγκαταστάτης δεν τον αναγνωρίζει, χρησιμοποίησε το portable ZIP σε ξεχωριστό φάκελο. Μην αντικαταστήσεις ή διαγράψεις τον υπάρχοντα φάκελο. Οι επόμενες ενημερώσεις θα γίνονται από τις Ρυθμίσεις → Update.</p>
     </aside>
+
+    <section aria-labelledby="studyapp-user-guides"><h2 id="studyapp-user-guides">Οδηγός χρήσης StudyApp (PDF)</h2><p class="secondary">Έκδοση αναφοράς για Desktop 1.7.52, με κάλυψη Microsoft Store, Android BETA και Web όπως περιγράφεται στον οδηγό.</p><div class="user-guide-actions"><a class="user-guide-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/guides/StudyApp_User_Guide_EN_v1.7.52.pdf" hreflang="en">English · 64 σελίδες</a><a class="user-guide-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/guides/StudyApp_User_Guide_EL_v1.7.52.pdf" hreflang="el">Ελληνικά · 64 σελίδες</a><a class="user-guide-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/guides/StudyApp_User_Guide_EN-EL_v1.7.52.pdf">Δίγλωσσο · 127 σελίδες</a></div></section>
+
+    <details id="studyapp-feedback"><summary>Αξιολόγηση και δοκιμές (διαδραστικά PDF)</summary><p class="secondary">Επιλέξτε την έκδοση, κατεβάστε το κενό ερωτηματολόγιο, συμπληρώστε το και αποθηκεύστε το. Οι απαντήσεις δεν ανεβαίνουν αυτόματα. Μην γράφετε ονόματα, στοιχεία λογαριασμών, κλειδιά ή προσωπικό υλικό.</p><ul><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/01-StudyApp-Windows-Setup-Feedback-EL-EN-Fillable-r3.pdf">Windows Setup (EXE) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/02-StudyApp-Windows-Portable-Feedback-EL-EN-Fillable-r3.pdf">Windows Portable (ZIP) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/03-StudyApp-Linux-Feedback-EL-EN-Fillable-r3.pdf">Linux (TAR.GZ) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/04-StudyApp-macOS-Apple-Silicon-Feedback-EL-EN-Fillable-r3.pdf">macOS Apple Silicon · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/05-StudyApp-macOS-Intel-Feedback-EL-EN-Fillable-r3.pdf">macOS Intel · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/06-StudyApp-Windows-Microsoft-Store-Feedback-EL-EN-Fillable-r3.pdf">Microsoft Store (MSIX) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/07-StudyApp-Android-Cloud-Tablet-Feedback-EL-EN-Fillable-r3.pdf">Android Cloud Tablet (BETA) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/08-StudyApp-Android-Practice-Phone-Feedback-EL-EN-Fillable-r3.pdf">Android Practice Phone (BETA) · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/09-StudyApp-StudyApp-Web-Feedback-EL-EN-Fillable-r3.pdf">StudyApp Web · PDF</a></li><li><a class="feedback-link" href="https://raw.githubusercontent.com/mmark76/StudyApp-Releases/guide-assets/feedback/10-StudyApp-Landing-Download-Site-Feedback-EL-EN-Fillable-r3.pdf">Σελίδα παρουσίασης / λήψης · PDF</a></li></ul></details>
 
     <section aria-labelledby="start">
       <h2 id="start">Πρώτη εκκίνηση</h2>
@@ -154,33 +161,38 @@
         <p>Οι χειροκίνητες λήψεις χρησιμοποιούν το Cloudflare Turnstile για εντοπισμό αυτοματοποιημένης κίνησης. Η Cloudflare επεξεργάζεται τεχνικά σήματα του browser για ασφάλεια, ξεχωριστά από τα analytics. Οι εκδόσεις φιλοξενούνται στο GitHub. Δες την <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Ενημέρωση απορρήτου Cloudflare Turnstile</a>.</p>
       </details>
     </section>
-    <section aria-labelledby="personal-use">
-      <h2 id="personal-use">Όροι προσωπικής χρήσης και άδεια</h2>
-      <p>Copyright © 2026 Markellos Markides. Με επιφύλαξη παντός δικαιώματος. Τα στοιχεία τρίτων διατηρούν τις δικές τους άδειες. Δες την πλήρη νομική ενημέρωση εντός StudyApp.</p>
-      <p>Μπορείς να κατεβάσεις, να εγκαταστήσεις και να εκτελέσεις ένα αμετάβλητο επίσημο δημόσιο πακέτο της εφαρμογής στις δικές σου συσκευές για τη συνήθη προσωπική σου μελέτη, συμπεριλαμβανομένων των αντιγράφων που απαιτούνται για την εγκατάσταση και τη χρήση. Δεν μεταβιβάζονται δικαιώματα πνευματικής ιδιοκτησίας ούτε παρέχεται πρόσβαση στον πηγαίο κώδικα.</p>
-      <p>Άλλη αντιγραφή, τροποποίηση, αναδιανομή, αναδημοσίευση, παραχώρηση άδειας, πώληση ή άλλη εκμετάλλευση απαιτεί προηγούμενη γραπτή άδεια, εκτός από δικαιώματα που ο εφαρμοστέος νόμος δεν επιτρέπει να περιοριστούν.</p>
-      <p>Το έργο παρέχεται ως έχει, χωρίς εγγύηση στον βαθμό που επιτρέπει ο νόμος.</p>
+    <section aria-labelledby="personal-use-heading">
+      <details id="personal-use">
+        <summary id="personal-use-heading">Όροι προσωπικής χρήσης και άδεια</summary>
+        <p>Copyright © 2026 Markellos Markides. Με επιφύλαξη παντός δικαιώματος. Τα στοιχεία τρίτων διατηρούν τις δικές τους άδειες. Δες την πλήρη νομική ενημέρωση εντός StudyApp.</p>
+        <p>Μπορείς να κατεβάσεις, να εγκαταστήσεις και να εκτελέσεις ένα αμετάβλητο επίσημο δημόσιο πακέτο της εφαρμογής στις δικές σου συσκευές για τη συνήθη προσωπική σου μελέτη, συμπεριλαμβανομένων των αντιγράφων που απαιτούνται για την εγκατάσταση και τη χρήση. Δεν μεταβιβάζονται δικαιώματα πνευματικής ιδιοκτησίας ούτε παρέχεται πρόσβαση στον πηγαίο κώδικα.</p>
+        <p>Άλλη αντιγραφή, τροποποίηση, αναδιανομή, αναδημοσίευση, παραχώρηση άδειας, πώληση ή άλλη εκμετάλλευση απαιτεί προηγούμενη γραπτή άδεια, εκτός από δικαιώματα που ο εφαρμοστέος νόμος δεν επιτρέπει να περιοριστούν.</p>
+        <p>Το έργο παρέχεται ως έχει, χωρίς εγγύηση στον βαθμό που επιτρέπει ο νόμος.</p>
+      </details>
     </section>
-    <section aria-labelledby="installation-and-removal">
-      <h2 id="installation-and-removal">Εγκατάσταση, ασφαλής αφαίρεση και διατήρηση δεδομένων</h2>
-      <p>Το Windows Setup δεν αντικαθιστά υπάρχοντα φάκελο App ούτε δημιουργεί πρόγραμμα απεγκατάστασης. Για τρέχουσες εγκαταστάσεις χρησιμοποίησε Ρυθμίσεις → Update. Ένας νέος portable φάκελος δεν μεταφέρει δεδομένα σε άλλον browser ή προφίλ. Πριν από την αφαίρεση εξήγαγε πρόοδο και ρυθμίσεις σε JSON και αντέγραψε χωριστά τα αρχεία: το JSON δεν περιλαμβάνει αποθηκευμένα αρχεία, αντίγραφα στα Έγγραφα, ιστορικό συνομιλιών ή διαπιστευτήρια.</p>
-      <p>Αν θέλεις να αφαιρέσεις προστατευμένες συνδέσεις, χρησιμοποίησε τα αντίστοιχα κουμπιά Αποσύνδεσης ή Αφαίρεσης αποθηκευμένου κλειδιού όσο λειτουργεί η εφαρμογή. Η Αποσύνδεση επιχειρεί ανάκληση στον πάροχο όπου υποστηρίζεται. Η αφαίρεση της εφαρμογής δεν διαγράφει διαπιστευτήρια, δεν ανακαλεί λογαριασμούς και δεν σταματά χρεώσιμους πόρους cloud.</p>
-      <p>Windows: αν είχες ενεργοποιήσει την προαιρετική εκκίνηση Start, κατάργησε την καταχώρισή της με το Configure StudyApp Start.bat και αφαίρεσε μόνο τη συντόμευση StudyApp αν παραμένει. Αποθήκευσε την εργασία σου και εκτέλεσε το Stop StudyApp Local Server.bat πριν την αφαίρεση. Το κλείσιμο του τελευταίου καταχωρισμένου εγγράφου του browser ξεκινά περίοδο χάριτος 30 δευτερολέπτων μόνο αν παραδοθεί το σήμα κλεισίματος. Η αδράνεια ή η απουσία heartbeat δεν σταματά τον server· χρησιμοποίησε ρητά το Stop αν καταρρεύσει ο browser. Linux/macOS: ακολούθησε τις οδηγίες τερματισμού του πακέτου.</p>
-      <p>Αφαίρεσε μόνο τον γνωστό φάκελο App ή τον αποσυμπιεσμένο φάκελο portable. Μην διαγράψεις ολόκληρο τον γονικό φάκελο StudyApp ή τα Έγγραφα. Διατήρησε τα πρωτότυπα και τους χωριστούς φακέλους Chat History, Study Material, αποτελεσμάτων μελέτης και Data, καθώς και τυχόν προσαρμοσμένο φάκελο ιστορικού.</p>
-      <p>Τα δεδομένα ιστοτόπου του browser και τα χωριστά αρχεία στα Έγγραφα είναι διαφορετικοί χώροι αποθήκευσης. Η αφαίρεση των αρχείων της εφαρμογής δεν διαγράφει κανέναν από τους δύο, ούτε προστατευμένες συνδέσεις. Κράτησε αντίγραφο κάθε είδους δεδομένων χωριστά πριν το διαγράψεις. Τα δεδομένα ιστότοπου εξαρτώνται από την προέλευση και το προφίλ του browser· ο συγχρονισμός φακέλων του λειτουργικού (π.χ. OneDrive) μπορεί να αντιγράψει απλά αρχεία online. Στο Android BETA, η απεγκατάσταση από το λειτουργικό μπορεί να διαγράψει τοπικά δεδομένα εφαρμογής· κράτησε πρώτα ανεξάρτητα αντίγραφα.</p>
-      <p>Χρησιμοποίησε το Email υποστήριξης παραπάνω ή τα Σχόλια στην εφαρμογή. Μην στείλεις κλειδιά API, κωδικούς ή ιδιωτικό υλικό μελέτης· ανέφερε την έκδοση και το λειτουργικό.</p>
+    <section aria-labelledby="installation-and-removal-heading">
+      <details id="installation-and-removal">
+        <summary id="installation-and-removal-heading">Εγκατάσταση, ασφαλής αφαίρεση και διατήρηση δεδομένων</summary>
+        <p>Το Windows Setup δεν αντικαθιστά υπάρχοντα φάκελο App ούτε δημιουργεί πρόγραμμα απεγκατάστασης. Για τρέχουσες εγκαταστάσεις χρησιμοποίησε Ρυθμίσεις → Update. Ένας νέος portable φάκελος δεν μεταφέρει δεδομένα σε άλλον browser ή προφίλ. Πριν από την αφαίρεση εξήγαγε πρόοδο και ρυθμίσεις σε JSON και αντέγραψε χωριστά τα αρχεία: το JSON δεν περιλαμβάνει αποθηκευμένα αρχεία, αντίγραφα στα Έγγραφα, ιστορικό συνομιλιών ή διαπιστευτήρια.</p>
+        <p>Αν θέλεις να αφαιρέσεις προστατευμένες συνδέσεις, χρησιμοποίησε τα αντίστοιχα κουμπιά Αποσύνδεσης ή Αφαίρεσης αποθηκευμένου κλειδιού όσο λειτουργεί η εφαρμογή. Η Αποσύνδεση επιχειρεί ανάκληση στον πάροχο όπου υποστηρίζεται. Η αφαίρεση της εφαρμογής δεν διαγράφει διαπιστευτήρια, δεν ανακαλεί λογαριασμούς και δεν σταματά χρεώσιμους πόρους cloud.</p>
+        <p>Windows: αν είχες ενεργοποιήσει την προαιρετική εκκίνηση Start, κατάργησε την καταχώρισή της με το Configure StudyApp Start.bat και αφαίρεσε μόνο τη συντόμευση StudyApp αν παραμένει. Αποθήκευσε την εργασία σου και εκτέλεσε το Stop StudyApp Local Server.bat πριν την αφαίρεση. Το κλείσιμο του τελευταίου καταχωρισμένου εγγράφου του browser ξεκινά περίοδο χάριτος 30 δευτερολέπτων μόνο αν παραδοθεί το σήμα κλεισίματος. Η αδράνεια ή η απουσία heartbeat δεν σταματά τον server· χρησιμοποίησε ρητά το Stop αν καταρρεύσει ο browser. Linux/macOS: ακολούθησε τις οδηγίες τερματισμού του πακέτου.</p>
+        <p>Αφαίρεσε μόνο τον γνωστό φάκελο App ή τον αποσυμπιεσμένο φάκελο portable. Μην διαγράψεις ολόκληρο τον γονικό φάκελο StudyApp ή τα Έγγραφα. Διατήρησε τα πρωτότυπα και τους χωριστούς φακέλους Chat History, Study Material, αποτελεσμάτων μελέτης και Data, καθώς και τυχόν προσαρμοσμένο φάκελο ιστορικού.</p>
+        <p>Τα δεδομένα ιστοτόπου του browser και τα χωριστά αρχεία στα Έγγραφα είναι διαφορετικοί χώροι αποθήκευσης. Η αφαίρεση των αρχείων της εφαρμογής δεν διαγράφει κανέναν από τους δύο, ούτε προστατευμένες συνδέσεις. Κράτησε αντίγραφο κάθε είδους δεδομένων χωριστά πριν το διαγράψεις. Τα δεδομένα ιστότοπου εξαρτώνται από την προέλευση και το προφίλ του browser· ο συγχρονισμός φακέλων του λειτουργικού (π.χ. OneDrive) μπορεί να αντιγράψει απλά αρχεία online. Στο Android BETA, η απεγκατάσταση από το λειτουργικό μπορεί να διαγράψει τοπικά δεδομένα εφαρμογής· κράτησε πρώτα ανεξάρτητα αντίγραφα.</p>
+        <p>Χρησιμοποίησε το Email υποστήριξης παραπάνω ή τα Σχόλια στην εφαρμογή. Μην στείλεις κλειδιά API, κωδικούς ή ιδιωτικό υλικό μελέτης· ανέφερε την έκδοση και το λειτουργικό.</p>
+      </details>
     </section>
     <footer>© 2026 Markellos Markides. Με επιφύλαξη παντός δικαιώματος. · <a href="#privacy-and-costs" data-open-privacy>Απόρρητο, analytics, χρεώσεις και άδεια</a></footer>
     <script>
       (function () {
-        const policy = document.getElementById("privacy-and-costs");
-        function openLinkedPolicy() {
-          if (window.location.hash === "#privacy-and-costs") policy.open = true;
+        const ids = ["privacy-and-costs", "personal-use", "installation-and-removal"];
+        function openLinkedPolicy(hash = window.location.hash) {
+          const id = ids.find(candidate => hash === "#" + candidate);
+          if (id) document.getElementById(id).open = true;
         }
         openLinkedPolicy();
-        window.addEventListener("hashchange", openLinkedPolicy);
-        document.querySelectorAll('a[data-open-privacy]').forEach(link => {
-          link.addEventListener("click", () => { policy.open = true; });
+        window.addEventListener("hashchange", () => openLinkedPolicy());
+        document.querySelectorAll('a').forEach(link => {
+          link.addEventListener("click", () => openLinkedPolicy(link.hash));
         });
       })();
     </script>
